@@ -9,6 +9,7 @@ import { SpecCompare } from "./sections/SpecCompare";
 import { Paths } from "./sections/Paths";
 import { FinishingList } from "./sections/FinishingList";
 import { Warranty } from "./sections/Warranty";
+import { SiteGallery } from "./sections/SiteGallery";
 import { Projects } from "./sections/Projects";
 import { Testimonials } from "./sections/Testimonials";
 import { Audience } from "./sections/Audience";
@@ -28,6 +29,7 @@ function App() {
         <Paths />
         <FinishingList />
         <Warranty />
+        <SiteGallery />
         <Projects />
         <Testimonials />
         <Audience />

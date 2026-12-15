@@ -389,6 +389,19 @@ const ar = {
     title: "مشاريع منجزة",
     subtitle: "نماذج من مشاريعنا في المنطقة الشرقية.",
   },
+  site: {
+    eyebrow: "من مواقع العمل",
+    title: "من المصنع إلى موقعك",
+    subtitle: "لقطات حقيقية من فيلا في المنطقة الشرقية أثناء التوريد والتركيب.",
+    captions: [
+      "شباك ألمنيوم معزول بعد التركيب",
+      "فريقنا يركّب وحدات المطبخ",
+      "الصالة أثناء التركيب",
+      "قطاعات ألمنيوم وصلت من المصنع",
+      "شبابيك مغلّفة بالكامل للحماية في الشحن",
+      "باب مع فتحة زجاج علوية قبل التركيب",
+    ],
+  },
   testimonials: {
     eyebrow: "آراء العملاء",
     title: "ماذا يقول عملاؤنا",
@@ -753,6 +766,19 @@ const en: Translation = {
     eyebrow: "Our work",
     title: "Completed projects",
     subtitle: "A selection of our projects in the Eastern Province.",
+  },
+  site: {
+    eyebrow: "On site",
+    title: "From the factory to your home",
+    subtitle: "Real shots from a villa in the Eastern Province during delivery and installation.",
+    captions: [
+      "Insulated aluminum window, installed",
+      "Our team assembling the kitchen units",
+      "The living hall during installation",
+      "Aluminum frames fresh from the factory",
+      "Windows fully wrapped for shipping",
+      "A door with a glass transom, before installation",
+    ],
   },
   testimonials: {
     eyebrow: "Client reviews",
