@@ -21,7 +21,7 @@ const ar = {
   hero: {
     title: "تشطيب بمواصفات أعلى",
     subtitle:
-      "من رفع المقاسات إلى تسليم المفتاح. نختار الخامات من مصانع الصين ومعارضها، ويتولى فريقنا التركيب والضمان.",
+      "أنت تختار بنفسك من معارض في الصين فحصناها ونتعامل معها منذ سنوات، ونحن نتولى رفع المقاسات والإرشاد والشحن والتركيب.",
     ctaPrimary: "احجز رفع المقاسات",
     ctaSecondary: "قارن المواصفات",
     badgeYears: "15+",
@@ -61,7 +61,7 @@ const ar = {
         description: "خاصة المطابخ وأجهزتها، والأبواب الداخلية، والسكاي لايت، والأبواب المطوية.",
       },
       {
-        title: "نختار الأنسب لكل بند",
+        title: "نرشدك للأنسب لكل بند",
         description: "إذا كان البند المحلي أنسب، نوفّره من السوق المحلي.",
       },
     ],
@@ -99,6 +99,17 @@ const ar = {
       },
     ],
   },
+  role: {
+    eyebrow: "دورنا ودورك",
+    title: "أنت تختار، ونحن نتولى الباقي",
+    subtitle: "لا نختار عنك. تطلع معنا وتختار بنفسك في معارض فحصناها ونتعامل معها منذ سنوات.",
+    steps: [
+      { title: "نرفع المقاسات", text: "فنيونا يرفعون مقاسات موقعك بدقة قبل السفر، ونتحمّل مسؤوليتها." },
+      { title: "تختار بنفسك", text: "في معارض موثوقة جرّبناها، ونرشدك للمواصفة الأنسب لبيتك وأجواء المنطقة." },
+      { title: "نتولى الشحن", text: "نتابع الإنتاج والفحص قبل الشحن حتى تصل البضاعة إلى موقعك." },
+      { title: "نركّب لك", text: "إذا وصلت، يركّبها فريقنا ويسلّمك إياها جاهزة." },
+    ],
+  },
   paths: {
     eyebrow: "طريقة العمل",
     title: "طريقتان للعمل معنا",
@@ -107,7 +118,7 @@ const ar = {
         id: "visit",
         title: "زيارة المعارض في الصين",
         description:
-          "رحلة مدتها عشرة أيام: أسبوع للاختيار، والباقي لك. نرافقك ونرتّب جدول الزيارات حسب احتياجك، والرحلة خاصة بك وحدك.",
+          "تختار بنفسك في معارض فحصناها ونتعامل معها منذ سنوات. رحلة مدتها عشرة أيام: أسبوع للاختيار، والباقي لك. نرافقك ونرتّب جدول الزيارات حسب احتياجك، والرحلة خاصة بك وحدك.",
         extra: "للعائلات: ترافقكم موظفة من فريقنا منذ سنوات، تعرف المصانع وتتولى الترجمة والتنقل.",
         trip: [
           { label: "الأيام 1–7", text: "الاختيار في المعارض والمصانع" },
@@ -265,7 +276,7 @@ const ar = {
       { id: "p3", categoryKey: "pricing", question: "هل رفع المقاسات مجاني؟", answer: "لا. رسوم رفع المقاسات 2,000 ريال تُدفع مقدماً، ويُخصم منها 1,000 ريال بعد اكتمال التركيب. وعندما نرفع المقاسات بأنفسنا، نتحمل مسؤولية دقتها كاملة." },
       { id: "p4", categoryKey: "pricing", question: "كم العربون، وكيف تُقسم الدفعات؟", answer: "يُدفع العربون بعد اعتماد الطلب، وتختلف نسبته حسب المصنع. ويُدفع الباقي بعد انتهاء الإنتاج." },
       { id: "q1", categoryKey: "quality", question: "ماذا عن الصيانة؟", answer: "صيانة مجانية لمدة سنة لجميع القطع التي ركّبناها، وفريقنا موجود في المنطقة الشرقية." },
-      { id: "q2", categoryKey: "quality", question: "هل تناسب الخامات أجواء المنطقة الشرقية؟", answer: "نختار مواصفات تتحمل الحرارة والرطوبة، مثل العزل الحراري وزجاج Low-E في الشبابيك." },
+      { id: "q2", categoryKey: "quality", question: "هل تناسب الخامات أجواء المنطقة الشرقية؟", answer: "نرشدك إلى مواصفات تتحمل الحرارة والرطوبة، مثل العزل الحراري وزجاج Low-E في الشبابيك." },
       { id: "q3", categoryKey: "quality", question: "من يفحص البضاعة؟", answer: "يفحص فريقنا في الصين الطلب قبل شحنه." },
       { id: "q4", categoryKey: "quality", question: "ماذا لو انكسر شيء أثناء الشحن؟", answer: "نعوّضه دون تكلفة عليك." },
       { id: "q5", categoryKey: "quality", question: "هل تعمل الأجهزة في السعودية؟", answer: "نتأكد قبل الطلب من توافقها مع الكهرباء (60 هيرتز) والغاز في السعودية." },
@@ -431,7 +442,7 @@ const en: Translation = {
   hero: {
     title: "Fit-out to a higher spec",
     subtitle:
-      "From site measurement to handing over the keys. We pick what's worth it from China's factories and showrooms, then install and guarantee it ourselves.",
+      "You choose for yourself in China showrooms we've vetted and worked with for years. We handle measurement, guidance, shipping and installation.",
     ctaPrimary: "Book a measurement",
     ctaSecondary: "See the spec difference",
     badgeYears: "15+",
@@ -509,6 +520,17 @@ const en: Translation = {
       },
     ],
   },
+  role: {
+    eyebrow: "Your part, our part",
+    title: "You choose. We handle the rest.",
+    subtitle: "We don't choose for you. You come with us and pick for yourself in showrooms we've vetted and worked with for years.",
+    steps: [
+      { title: "We measure", text: "Our technicians take precise measurements of your site before the trip, and we stand behind them." },
+      { title: "You choose", text: "In trusted showrooms we know well, with our guidance on the right spec for your home and climate." },
+      { title: "We ship", text: "We follow production and pre-shipment inspection until everything reaches your site." },
+      { title: "We install", text: "Once it arrives, our team installs it and hands it over ready." },
+    ],
+  },
   paths: {
     eyebrow: "How we work",
     title: "Two ways to work with us",
@@ -517,7 +539,7 @@ const en: Translation = {
         id: "visit",
         title: "Visit the showrooms",
         description:
-          "A ten-day trip: one week to choose, the rest is yours to explore or revisit showrooms. We go with you and plan your route around what you need, with no time pressure from other clients.",
+          "You choose for yourself in showrooms we've vetted and worked with for years. A ten-day trip: one week to choose, the rest is yours to explore or revisit showrooms. We go with you and plan your route around what you need, with no time pressure from other clients.",
         extra: "For families: a female member of our team, with us for years, accompanies you, knows the factories and handles translation and transport.",
         trip: [
           { label: "Days 1–7", text: "Choosing in showrooms and factories" },

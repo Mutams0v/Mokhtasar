@@ -3,6 +3,7 @@ import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
 import { Hero } from "./sections/Hero";
+import { Role } from "./sections/Role";
 import { About } from "./sections/About";
 import { WhyChina } from "./sections/WhyChina";
 import { SpecCompare } from "./sections/SpecCompare";
@@ -24,6 +25,7 @@ function App() {
       <main>
         <Hero />
         <About />
+        <Role />
         <WhyChina />
         <SpecCompare />
         <Paths />
