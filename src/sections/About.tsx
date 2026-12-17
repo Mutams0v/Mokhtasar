@@ -2,6 +2,7 @@ import { useLanguage } from "../i18n/LanguageContext";
 import { Reveal } from "../components/Reveal";
 import { SmartImage } from "../components/SmartImage";
 import { images } from "../data/images";
+import { ChoiceVisual } from "../components/ChoiceVisual";
 
 export function About() {
   const { t } = useLanguage();
@@ -17,7 +18,11 @@ export function About() {
             </h2>
             <p className="mt-5 text-base leading-relaxed text-text-muted">{t.about.description}</p>
           </Reveal>
+        </div>
 
+        <ChoiceVisual />
+
+        <div className="mx-auto max-w-2xl text-center">
           <Reveal delay={0.1}>
             <div className="mt-8 rounded-sm border-s-2 border-accent bg-secondary-muted p-6 text-start">
               <p className="eyebrow">{t.about.goalLabel}</p>

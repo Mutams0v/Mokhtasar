@@ -34,7 +34,8 @@ const ar = {
     eyebrow: "من نحن",
     title: "من ضيق القائمة إلى سعة الخيارات",
     description:
-      "اعتاد الناس أن يختاروا من قائمة ضيقة رسمها لهم السوق، فتشابهت البيوت. فكرتنا أن نخرجك من هذا الإطار إلى سعة الخيارات الحديثة من مصادرها، بجودة تناسب تطلعاتك. مختصر مؤسسة تشطيب سعودية في المنطقة الشرقية، نعرف المصانع والمعارض في الصين معرفة مباشرة، ويتولى فنيونا رفع المقاسات والتركيب، فتتعامل مع جهة واحدة من البداية إلى التسليم.",
+      "من خيارات قليلة وعشوائية، إلى خيارات واسعة ومنظّمة.",
+    visual: { messy: "خيارات قليلة وعشوائية", organized: "خيارات واسعة ومنظّمة", cats: ["أبواب", "شبابيك", "مطابخ", "أرضيات", "إضاءة"] },
     goalLabel: "هدفنا",
     goalText: "أن تكون مرحلة التشطيب واضحة لك، وتعرف ماذا تختار ولماذا.",
     stats: [
@@ -455,7 +456,8 @@ const en: Translation = {
     eyebrow: "About us",
     title: "From a narrow menu to a world of choice",
     description:
-      "People have grown used to choosing from a narrow menu the market drew up for them, so homes end up looking alike. Our idea is to take you out of that frame and into the full range of modern options at their source, at a quality that matches your expectations. Mokhtasar is a Saudi fit-out establishment in the Eastern Province. We know the factories and showrooms in China first-hand, and our own technicians measure and install, so you deal with one party from start to handover.",
+      "From a few random options to a wide, organized range.",
+    visual: { messy: "A few random options", organized: "A wide, organized range", cats: ["Doors", "Windows", "Kitchens", "Flooring", "Lighting"] },
     goalLabel: "Our goal",
     goalText: "Building a home should be clear and enjoyable, with you understanding what you're buying and why.",
     stats: [
