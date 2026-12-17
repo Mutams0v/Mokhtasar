@@ -1,6 +1,7 @@
 import { useLanguage } from "../i18n/LanguageContext";
 import { Reveal } from "../components/Reveal";
-import { SmartImage } from "../components/SmartImage";
+import { ExpandingImage } from "../components/ExpandingImage";
+import { CountUp } from "../components/CountUp";
 import { images } from "../data/images";
 import { ChoiceVisual } from "../components/ChoiceVisual";
 
@@ -31,19 +32,15 @@ export function About() {
           </Reveal>
         </div>
 
-        <Reveal delay={0.12}>
-          <SmartImage
-            src={images.about}
-            alt={t.about.imageAlt}
-            className="mx-auto mt-12 aspect-[16/9] w-full max-w-4xl rounded-sm object-cover"
-          />
-        </Reveal>
+      </div>
+      <ExpandingImage src={images.about} alt={t.about.imageAlt} />
+      <div className="container-x">
 
         <Reveal delay={0.15}>
           <div className="mx-auto mt-12 grid max-w-2xl grid-cols-3 gap-6 border-t border-primary/10 pt-8">
             {t.about.stats.map((stat) => (
               <div key={stat.label} className="text-center">
-                <p className="font-heading text-2xl font-bold text-accent md:text-3xl">{stat.value}</p>
+                <p className="font-heading text-2xl font-bold text-accent md:text-3xl"><CountUp value={stat.value} /></p>
                 <p className="mt-1 text-xs leading-relaxed text-text-muted">{stat.label}</p>
               </div>
             ))}
