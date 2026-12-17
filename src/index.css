@@ -232,3 +232,9 @@ body {
   height: 2px;
   background-color: var(--color-accent);
 }
+
+@keyframes fadeword {
+  0% { opacity: 0; transform: translateY(6px); }
+  15%, 85% { opacity: 1; transform: none; }
+  100% { opacity: 0; }
+}

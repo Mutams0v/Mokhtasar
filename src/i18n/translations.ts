@@ -34,8 +34,8 @@ const ar = {
     eyebrow: "من نحن",
     title: "من ضيق القائمة إلى سعة الخيارات",
     description:
-      "من خيارات قليلة وعشوائية، إلى خيارات واسعة ومنظّمة.",
-    visual: { messy: "خيارات قليلة وعشوائية", organized: "خيارات واسعة ومنظّمة", cats: ["أبواب", "شبابيك", "مطابخ", "أرضيات", "إضاءة"] },
+      "",
+    visual: { words: ["خيارات محدودة", "موديلات مكررة", "اختيار عشوائي"], answer: "ما صارت مشكلة", oldLabel: "الطريقة المعتادة", old: ["محلات كثيرة بنفس الموديلات", "كل محل يرشّح بضاعته", "لا تعرف الجودة إلا بعد التركيب", "مقاس من جهة وتركيب من جهة"], newLabel: "مع مختصر", new: ["معارض فحصناها ونتعامل معها منذ سنوات", "خيارات واسعة مرتبة حسب كل بند", "نرشدك للمواصفة الأنسب، والقرار لك", "جهة واحدة من المقاس إلى التركيب"] },
     goalLabel: "هدفنا",
     goalText: "أن تكون مرحلة التشطيب واضحة لك، وتعرف ماذا تختار ولماذا.",
     stats: [
@@ -456,8 +456,8 @@ const en: Translation = {
     eyebrow: "About us",
     title: "From a narrow menu to a world of choice",
     description:
-      "From a few random options to a wide, organized range.",
-    visual: { messy: "A few random options", organized: "A wide, organized range", cats: ["Doors", "Windows", "Kitchens", "Flooring", "Lighting"] },
+      "",
+    visual: { words: ["Limited options", "The same models", "Random picks"], answer: "Not a problem anymore", oldLabel: "The usual way", old: ["Many shops, the same models", "Every shop pushes its own stock", "You only see the quality after installation", "One party measures, another installs"], newLabel: "With Mokhtasar", new: ["Showrooms we've vetted and worked with for years", "A wide range, organized by item", "We guide you to the right spec, you decide", "One party from measurement to installation"] },
     goalLabel: "Our goal",
     goalText: "Building a home should be clear and enjoyable, with you understanding what you're buying and why.",
     stats: [

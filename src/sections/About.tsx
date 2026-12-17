@@ -16,7 +16,7 @@ export function About() {
             <h2 className="font-heading mt-3 text-3xl font-bold leading-snug text-primary md:text-4xl">
               {t.about.title}
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-text-muted">{t.about.description}</p>
+            {t.about.description && <p className="mt-5 text-base leading-relaxed text-text-muted">{t.about.description}</p>}
           </Reveal>
         </div>
 
