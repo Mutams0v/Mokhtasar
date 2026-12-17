@@ -394,12 +394,14 @@ const ar = {
     title: "من المصنع إلى موقعك",
     subtitle: "لقطات حقيقية من فيلا في المنطقة الشرقية أثناء التوريد والتركيب.",
     captions: [
+      "مطبخ مع جزيرة وسطح رخامي",
+      "خزانة ملابس بإضاءة LED مدمجة",
+      "غرفة ملابس أثناء التركيب",
+      "مطبخ تحضيري بخزائن حتى السقف",
       "شباك ألمنيوم معزول بعد التركيب",
       "فريقنا يركّب وحدات المطبخ",
       "الصالة أثناء التركيب",
       "قطاعات ألمنيوم وصلت من المصنع",
-      "شبابيك مغلّفة بالكامل للحماية في الشحن",
-      "باب مع فتحة زجاج علوية قبل التركيب",
     ],
   },
   testimonials: {
@@ -772,12 +774,14 @@ const en: Translation = {
     title: "From the factory to your home",
     subtitle: "Real shots from a villa in the Eastern Province during delivery and installation.",
     captions: [
+      "Kitchen with an island and marble-look top",
+      "Wardrobe with built-in LED lighting",
+      "Walk-in closet during installation",
+      "Prep kitchen with full-height cabinets",
       "Insulated aluminum window, installed",
       "Our team assembling the kitchen units",
       "The living hall during installation",
       "Aluminum frames fresh from the factory",
-      "Windows fully wrapped for shipping",
-      "A door with a glass transom, before installation",
     ],
   },
   testimonials: {
