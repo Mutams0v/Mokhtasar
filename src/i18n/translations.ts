@@ -139,7 +139,7 @@ const ar = {
   },
   journey: {
     title: "المراحل والمدد",
-    total: "من اعتماد الطلب حتى وصوله: نحو 5 أسابيع في الظروف المعتادة.",
+    total: "من اعتماد الطلب حتى وصوله: نحو 6 أسابيع في الظروف الحالية.",
     steps: [
       { title: "رفع المقاسات", description: "زيارة الموقع وتوثيق التفاصيل.", duration: "" },
       { title: "الاختيار", description: "في المعارض أو عن بُعد.", duration: "" },
@@ -265,6 +265,8 @@ const ar = {
     allLabel: "الكل",
     searchPlaceholder: "ابحث عن سؤال...",
     empty: "لا توجد نتائج. جرّب كلمة أخرى أو تواصل معنا على واتساب.",
+    showMore: "عرض كل الأسئلة",
+    showLess: "عرض أقل",
     categories: {
       pricing: "الأسعار والدفع",
       quality: "الجودة والضمان",
@@ -394,6 +396,8 @@ const ar = {
   },
   whatsapp: {
     ariaLabel: "تواصل معنا عبر واتساب",
+    short: "واتساب",
+    book: "احجز رفع المقاسات",
     message: "السلام عليكم، أرغب في الاستفسار عن مشروع تشطيب.",
   },
   projects: {
@@ -561,7 +565,7 @@ const en: Translation = {
   },
   journey: {
     title: "Steps and timings",
-    total: "From order approval to arrival: about 5 weeks under normal conditions.",
+    total: "From order approval to arrival: about 6 weeks under current conditions.",
     steps: [
       { title: "Site measurement", description: "We visit the site and document every detail.", duration: "" },
       { title: "Selection", description: "In the showrooms or remotely.", duration: "" },
@@ -657,6 +661,8 @@ const en: Translation = {
     allLabel: "All",
     searchPlaceholder: "Search a question...",
     empty: "No question matches those words. Try another word or ask us on WhatsApp.",
+    showMore: "Show all questions",
+    showLess: "Show less",
     categories: {
       pricing: "Pricing and payment",
       quality: "Quality and warranty",
@@ -785,6 +791,8 @@ const en: Translation = {
     ],
   },
   whatsapp: {
+    short: "WhatsApp",
+    book: "Book a measurement",
     ariaLabel: "Contact us on WhatsApp",
     message: "Hello, I'm interested in a fit-out project...",
   },

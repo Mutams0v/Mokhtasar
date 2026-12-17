@@ -1,4 +1,3 @@
-import { useReducedMotion } from "framer-motion";
 import { AppWindow, ChefHat, DoorOpen, Sun } from "lucide-react";
 import { useLanguage } from "../i18n/LanguageContext";
 import { Reveal } from "../components/Reveal";
@@ -14,7 +13,6 @@ const ICONS: Record<string, typeof DoorOpen> = {
 
 export function SpecCompare() {
   const { t } = useLanguage();
-  const reduce = useReducedMotion();
 
   return (
     <section id="specs" className="section-pad bg-primary">
@@ -24,11 +22,11 @@ export function SpecCompare() {
           <h2 className="font-heading mt-3 text-3xl font-bold text-white md:text-5xl">{t.specs.title}</h2>
         </Reveal>
 
-        <div className="mx-auto mt-12 grid max-w-5xl gap-px overflow-hidden rounded-sm border border-white/10 bg-white/10 sm:grid-cols-2">
-          {t.specs.items.map((item, i) => {
+        <div className="rail mx-auto mt-12 max-w-5xl md:grid-cols-2 md:gap-px md:overflow-hidden md:rounded-sm md:border md:border-white/10 md:bg-white/10">
+          {t.specs.items.map((item) => {
             const Icon = ICONS[item.id] ?? DoorOpen;
             return (
-              <Reveal key={item.id} delay={reduce ? 0 : (i % 2) * 0.08} className="bg-primary">
+              <div key={item.id} className="overflow-hidden rounded-sm border border-white/10 bg-primary md:rounded-none md:border-0">
                 <div className="relative aspect-[16/9] overflow-hidden">
                   <SmartImage
                     src={images.specs[item.id] ?? images.hero}
@@ -67,7 +65,7 @@ export function SpecCompare() {
                     </ul>
                   </div>
                 </div>
-              </Reveal>
+              </div>
             );
           })}
         </div>

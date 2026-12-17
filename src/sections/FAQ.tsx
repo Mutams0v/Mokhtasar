@@ -13,6 +13,7 @@ export function FAQ() {
   const [activeCategory, setActiveCategory] = useState<CategoryKey | "all">("all");
   const [query, setQuery] = useState("");
   const [openId, setOpenId] = useState<string | null>(null);
+  const [expanded, setExpanded] = useState(false);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -75,7 +76,7 @@ export function FAQ() {
         </Reveal>
 
         <div className="mx-auto mt-10 max-w-3xl space-y-3">
-          {filtered.map((item, i) => (
+          {(expanded || query || activeCategory !== "all" ? filtered : filtered.slice(0, 6)).map((item, i) => (
             <Reveal key={item.id} delay={Math.min(i * 0.04, 0.3)}>
               <AccordionItem
                 question={item.question}
@@ -85,6 +86,13 @@ export function FAQ() {
               />
             </Reveal>
           ))}
+          {!query && activeCategory === "all" && filtered.length > 6 && (
+            <div className="pt-3 text-center">
+              <button type="button" onClick={() => setExpanded((e) => !e)} className="btn-secondary !text-primary !border-primary/20">
+                {expanded ? t.faq.showLess : `${t.faq.showMore} (${filtered.length})`}
+              </button>
+            </div>
+          )}
           {filtered.length === 0 && (
             <p className="py-10 text-center text-sm text-text-muted">{t.faq.empty}</p>
           )}

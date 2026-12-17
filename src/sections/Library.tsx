@@ -18,13 +18,13 @@ export function Library() {
           <h2 className="font-heading mt-3 text-3xl font-bold text-primary md:text-4xl">{t.library.title}</h2>
         </Reveal>
 
-        <div className="mt-10 grid border-t border-primary/10 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="rail mt-10 md:grid-cols-2 md:gap-x-8 lg:grid-cols-3">
           {t.library.items.map((item) => (
             <button
               key={item.id}
               type="button"
               onClick={() => setActiveId(item.id)}
-              className="group flex flex-col items-start gap-2 border-b border-primary/10 py-7 text-start transition-colors sm:pe-8 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
+              className="group flex flex-col items-start gap-2 rounded-sm py-2 text-start transition-colors md:border-b md:border-primary/10 md:py-7 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
             >
               {images.library[item.id] && (
                 <SmartImage
